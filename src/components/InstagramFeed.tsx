@@ -15,7 +15,7 @@ export const InstagramFeed = () => {
 
   useEffect(() => {
     // Token de larga duración generado en Meta
-    const token = 'IGAGMHNIzB6eFBZAGJGNS1kaTBMTGY4NEhiaDlBMHlRMXJVZAGZARcXBPcDJNbndhU0ZABcWcwZA3NmWnVXdTgweE9odnp6VnVkY2gxQWVxam9TdWlCbkcwSkFtT0FfRkVaRzBxcUIxRXNsZA0VHYTQwbmlCdzRwRk5aeXEzZADc5ZAEEtdwZDZD'; 
+    const token = 'IGAGMHNIzB6eFBZAGZAVcjlnem55SFhXMk5NNTBmU1VXWFdmd1Rza2Y5WEtFTTZAPbjhzYnJMWmh5ZA3hkNHdNcnRmYmQzMEk4dTI1MDktbUozOXRzdEk3QlYwT0lxVGpTX1Y5bTRaSVYtTFVMVGd3T3BsUnFEOUl2ZAVUxQ1c3blo5SQZDZD'; 
     
     // Petición a la API con límite de 50 publicaciones
     const url = `https://graph.instagram.com/me/media?fields=id,media_type,media_url,permalink&limit=50&access_token=${token}`;
