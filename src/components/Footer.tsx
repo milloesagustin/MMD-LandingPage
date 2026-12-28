@@ -26,7 +26,7 @@ export function Footer() {
             </div>
             <div>
               <h3 className="text-xs font-bold uppercase tracking-widest text-white/40 mb-1">Correo</h3>
-              <a href="mailto:felipe@mmd.cl" className="text-base text-white hover:text-neon-green transition-colors">felipe@mmd.cl</a>
+              <a href="mailto:felipe@mmdtechnicalsupport.cl" className="text-base text-white hover:text-neon-green transition-colors">felipe@mmdtechnicalsupport.cl</a>
             </div>
           </div>
           
